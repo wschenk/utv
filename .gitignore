@@ -1,0 +1,11 @@
+.DS_Store
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Exclude temporary renders, PDF verification rasters, and CalculiX FEA mesh/VTU outputs
+tmp/*
+!tmp/*.py
+!tmp/fea_mk5/
+tmp/fea_mk5/*
+!tmp/fea_mk5/summary.json

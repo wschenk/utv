@@ -1,0 +1,59 @@
+{
+  "mk5_bed_rail": {
+    "step": "STEP/scs_mk5/mk5_bed_rail.step",
+    "ok": true,
+    "max_von_mises_MPa": 115.0584,
+    "safety_factor": 2.172,
+    "max_displacement_mm": 0.498665,
+    "findings": [
+      "warning:solver_note",
+      "warning:solver_note"
+    ]
+  },
+  "mk5_outrigger_bracket": {
+    "step": "STEP/scs_mk5/mk5_outrigger_bracket.step",
+    "ok": true,
+    "max_von_mises_MPa": 93.6277,
+    "safety_factor": 2.67,
+    "max_displacement_mm": 1.069502,
+    "findings": []
+  },
+  "mk5_actuator_clevis": {
+    "step": "STEP/scs_mk5/mk5_actuator_clevis.step",
+    "ok": true,
+    "max_von_mises_MPa": 203.6715,
+    "safety_factor": 1.227,
+    "max_displacement_mm": 0.039181,
+    "findings": [
+      "warning:low_margin",
+      "warning:peak_at_fixture"
+    ]
+  },
+  "mk5_b_pillar": {
+    "step": "STEP/scs_mk5/mk5_b_pillar.step",
+    "ok": true,
+    "max_von_mises_MPa": 108.5989,
+    "safety_factor": 2.302,
+    "max_displacement_mm": 0.329331,
+    "findings": [
+      "warning:solver_note",
+      "warning:solver_note"
+    ]
+  },
+  "mk5_spring_hanger": {
+    "step": "STEP/scs_mk5/mk5_spring_hanger.step",
+    "ok": true,
+    "max_von_mises_MPa": 66.143,
+    "safety_factor": 3.779,
+    "max_displacement_mm": 0.037988,
+    "findings": []
+  },
+  "mk5_bed_gate_arm": {
+    "step": "STEP/scs_mk5/mk5_bed_gate_arm.step",
+    "ok": true,
+    "max_von_mises_MPa": 104.7337,
+    "safety_factor": 2.387,
+    "max_displacement_mm": 0.401957,
+    "findings": []
+  }
+}
